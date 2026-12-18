@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-brand: #ff014f;
+  --color-brand-dark: #d60042;
+  --color-ink: #0a0a0a;
+  --font-sans: ui-sans-system, system-ui, "Segoe UI", Roboto, "Noto Sans Bengali", sans-serif;
+}
+
+body {
+  background: #ffffff;
+  color: #0a0a0a;
+  font-family: var(--font-sans);
+}
+
+::selection {
+  background: #ff014f;
+  color: #fff;
+}
