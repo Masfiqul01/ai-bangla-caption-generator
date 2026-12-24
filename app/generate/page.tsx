@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 
 export default function GeneratePage() {
   return (
-    <div className="mx-auto max-w-6xl px-4 py-12">
+    <div className="mx-auto max-w-[1280px] px-4 py-12 sm:px-6">
       <h1 className="text-3xl font-black tracking-tight sm:text-4xl">
         Caption <span className="text-[#ff014f]">Generator</span>
       </h1>
